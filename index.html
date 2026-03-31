@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Website</title>
+    <script src="https://kit.fontawesome.com/58a810656e.js"></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="wrapper">
+        <div class="container">
+            <div class="navbar">
+                <div class="logo-container">
+                    <img src="./images/userAsset/nav-logo.webp" class="logo">
+                    <div class="logo-text">auri Tyagi</div>
+
+                </div>
+                <div class="nav-items">
+                    <div><a href="#projects">Projects</a></div>
+                    <div><a href="#skilss">Skills</a></div>
+                    <div><a href="#contactme">Contact Me</a></div>
+                </div>
+            </div>
+            <div class="hero-section">
+            <div class="fadded-text">
+                Gauri Tyagi
+            </div>
+            <div class="hero-section-left">
+                <div class="hero-section-heading">Hi!! Gauri Tyagi</div>
+               <div class=" hero-section-heading hero-section-sub-heading">
+                I am a <span class="role"></span>
+
+               </div>
+<div class="hero-section-description">
+    I'm a software developer and here is my portfolio website.Here you'll learn about my journey as a software developer.
+
+</div>
+<div class="btn-pink" id="btn">Hire me</div>
+
+            </div>
+            <div class="hero-section-right">
+                <div class="user-image">
+                    <img src="./images/userAsset/IMG-20260326-WA0012.jpg"/>
+                </div>
+            </div>
+        </div>
+        </div>
+        <div class="project-section" id="projects">
+    <h2 class="page-header">Projects</h2>
+
+    <div class="project-container">
+
+        <!-- Project 1 -->
+        <div class="project-card">
+            <img src="./images/projects/project1.png" alt="project">
+
+            <div class="project-content">
+                <h3>E-Commerce Website</h3>
+                <p>Full stack shopping website with cart & payment integration.</p>
+
+                <div class="btn-group">
+                    <a href="#"><button class="btn">Live</button></a>
+                    <a href="#"><button class="btn">GitHub</button></a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card">
+            <img src="./images/projects/project2.png" alt="project">
+
+            <div class="project-content">
+                <h3>Chat Application</h3>
+                <p>Real-time chat app using WebSockets & Node.js.</p>
+
+                <div class="btn-group">
+                    <a href="#"><button class="btn">Live</button></a>
+                    <a href="#"><button class="btn">GitHub</button></a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="project-card">
+            <img src="./images/projects/project3.png" alt="project">
+
+            <div class="project-content">
+                <h3>Portfolio Website</h3>
+                <p>Personal portfolio using HTML, CSS & JavaScript.</p>
+
+                <div class="btn-group">
+                    <a href="#"><button class="btn">Live</button></a>
+                    <a href="#"><button class="btn">GitHub</button></a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+    <div class="contact-section" id="contact">
+    <h2 class="page-header">Contact Me</h2>
+
+    <div class="contact-wrapper">
+
+        <!-- LEFT SIDE (INFO) -->
+        <div class="contact-info">
+            <h3>Let's Connect</h3>
+            <p>Feel free to reach out for collaborations or just a friendly hello 👋</p>
+
+            <div class="info-item">
+                <i class="fa-solid fa-envelope"></i>
+                <span>gaurityagi@email.com</span>
+            </div>
+
+            <div class="info-item">
+                <i class="fa-solid fa-phone"></i>
+                <span>+91 9876543210</span>
+            </div>
+
+            <div class="social-icons">
+                <a href="#"><i class="fa-brands fa-github"></i></a>
+                <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+            </div>
+        </div>
+
+        <!-- RIGHT SIDE (FORM) -->
+        <form class="contact-form">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <input type="text" placeholder="Subject">
+
+            <textarea rows="5" placeholder="Your Message"></textarea>
+
+            <button type="submit" class="btn-pink">
+                Send Message <i class="fa-solid fa-paper-plane"></i>
+            </button>
+        </form>
+
+    </div>
+</div>
+
+<footer class="footer">
+
+    <div class="footer-content">
+
+        <!-- NAME + TAGLINE -->
+        <div class="footer-brand">
+            <h2>Gauri Tyagi</h2>
+            <p>Full Stack Developer | Building scalable web apps</p>
+        </div>
+
+        <!-- NAV LINKS -->
+        <div class="footer-links">
+            <a href="#projects">Projects</a>
+            <a href="#skills">Skills</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+        <!-- SOCIAL -->
+        <div class="footer-social">
+            <a href="#"><i class="fa-brands fa-github"></i></a>
+            <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+        </div>
+
+    </div>
+
+    <!-- LINE -->
+    <div class="footer-line"></div>
+
+    <!-- COPYRIGHT -->
+    <p class="footer-copy">© 2026 Gauri Tyagi. All rights reserved.</p>
+
+</footer>
+
+
+</div>
+
+        
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+<script src="https://kit.fontawesome.com/58a810656e.js" crossorigin="anonymous"></script>
+
+<script>
+var typed = new Typed(".role", {
+    strings: [
+        "Full Stack Developer",
+        "Web Developer",
+        "UI-UX Designer",
+        "Backend Developer",
+        "Coder"
+    ],
+    typeSpeed: 100,
+    backSpeed: 80,
+    backDelay: 1000,
+    loop: true
+});
+</script>
+
+</body>
+</html>
